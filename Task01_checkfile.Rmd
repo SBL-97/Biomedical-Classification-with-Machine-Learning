@@ -126,10 +126,10 @@ output: html_document
 
 
 ```{r}
-path_to_checkfile <- "/Users/sangbin/Desktop/대학원/SCEM/CourseWork/Task01_checkfile.Rmd"
+path_to_checkfile <- "Task01_checkfile.Rmd"
 
 # Change lab number to the one you want to check
-path_to_your_file <- "/Users/sangbin/Desktop/대학원/SCEM/CourseWork/Task01.Rmd"
+path_to_your_file <- "Task01.Rmd"
 
 
 mycheck <- consistency_checker(template_path = path_to_checkfile, submission_path = path_to_your_file)
